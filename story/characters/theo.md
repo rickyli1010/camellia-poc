@@ -1,11 +1,11 @@
-# Theo — the café owner (WARM / *the vacation disguised as contentment*)
+# Theo Calloway — the café owner (WARM / *the vacation disguised as contentment*)
 
-**Age 28.** Runs the café on the Camellia's ground floor; knew and loved Rosa. His
-kind of stuck: **his own dream stalled years ago and he calls it happiness.** The café
-was meant to be a *step* toward something of his own — his own place, somewhere else,
-a bigger life. Instead he stayed to keep it (and everyone who leans on it) afloat.
-He's moving for everyone and going nowhere himself. Heat flavor: **comfort that
-becomes hunger** — safety sharpening, slowly, into want.
+**Age 28.** Runs the café on the Camellia's ground floor; an **Alderton native** who
+knew and loved Rosa. His kind of stuck: **his own dream stalled years ago and he calls
+it happiness.** He was going to train as a chef and open a place of his own down in the
+city — then his family needed him, the café needed saving, Rosa needed a hand, and he
+stayed. One more season became ten. He's moving for everyone and going nowhere himself.
+Heat flavor: **comfort that becomes hunger** — safety sharpening, slowly, into want.
 
 ## Who he is
 Warm, grounded, nurturing, quietly sensual. Physically present and protective — the

@@ -1,11 +1,12 @@
-# Elias — the novelist upstairs (MYSTERY / *the vacation with no end*)
+# Elias Thorne — the novelist upstairs (MYSTERY / *the vacation with no end*)
 
-**Age 34.** His kind of stuck: **he stopped entirely.** He came to the Camellia on his
-own long vacation years ago, grieving a loss, and never finished it — stopped writing,
-stopped living, just stayed. He's the cautionary mirror of what the heroine could
-become: a pause that quietly became a whole life. He was the person closest to Rosa,
-and he holds her secret. Heat flavor: **depth that pulls you under** — restrained
-intensity, the gravity of a man who feels everything and shows almost none of it.
+**Age 34.** His kind of stuck: **he stopped entirely.** A novelist who had a name down
+in **the city** once — then a loss took it out of him, and years ago he came up the
+Wren to the Camellia, grieving, and never finished leaving. Stopped writing, stopped
+living, just stayed. He's the cautionary mirror of what the heroine could become: a
+pause that quietly became a whole life. He was the person closest to Rosa, and he holds
+her secret. Heat flavor: **depth that pulls you under** — restrained intensity, the
+gravity of a man who feels everything and shows almost none of it.
 
 ## Who he is
 Melancholy, guarded, precise, quietly warm beneath the reserve. Says less than he

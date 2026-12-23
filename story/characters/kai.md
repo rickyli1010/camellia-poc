@@ -1,11 +1,11 @@
-# Kai — the one who won't stop (RIVAL / *the vacation he refuses*)
+# Kai Mercer — the one who won't stop (RIVAL / *the vacation he refuses*)
 
 **Age 29.** His kind of stuck: **he refuses to admit he needs to stop.** He's the
-charming hotshot from the heroine's *old high-flying world* — a developer whose firm
-is circling the Camellia's block, and a face she half-recognizes from the life that
-just chewed her up. Still "winning," still running flat-out, successful at everything
-and belonging to nothing. Terrified that if he ever stops, he'll find nothing
-underneath. Heat flavor: **the spark you shouldn't.**
+charming face of **Harrow & Vance**, the city developer circling the Landing — and a
+figure from the heroine's *old city life*, the world that just chewed her up. Still
+"winning," still running flat-out, successful at everything and belonging to nothing.
+Terrified that if he ever stops, he'll find nothing underneath. Heat flavor: **the
+spark you shouldn't.**
 
 ## Who he is
 Smooth, fast, playful, provocative, morally grey — and infuriatingly right just often
@@ -20,8 +20,9 @@ and he respects exactly one thing: a worthy opponent. You — someone from his w
   reminded where he came from, the idea that stopping might be allowed.
 - **Core wound:** clawed out of real poverty and never stopped running; the one time
   he stopped, he lost everything, so he decided never to stop again. Success is the
-  mask. He half-envies the Camellia — a place people belong to — and would pave it
-  over to stop feeling that.
+  mask. He grew up in a riverside block a lot like the Landing — until a firm like his
+  own tore it down. He half-envies the Camellia — a place people belong to — and would
+  pave it over to stop feeling that.
 - **The mirror:** he's the life the heroine is tempted to run *back* to. His route is
   her choosing not to — or him choosing to get off the ride with her.
 

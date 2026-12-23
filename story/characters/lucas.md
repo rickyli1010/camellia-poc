@@ -1,18 +1,20 @@
 # Lucas Reyes — the architect (COLD / *the vacation he resists*)
 
 **Age 27.** His kind of stuck: **he can't stop working, and has nothing to work on.**
-He walked out of (or was quietly broken by) a prestige architecture firm after the
-project he gave everything to collapsed — and the relationship he'd neglected for it
-ended in the same stretch. Now he's a man who only knows how to work, calling his
-free-fall a "sabbatical." He turned up at the Camellia to "assess the structure" for
-the estate because an empty man needs a task. Heat flavor: **control slipping.**
+He made his name at a prestige firm down in **the city** — glass towers, impossible
+hours — until the project he'd given everything to collapsed and the relationship he'd
+neglected for it ended in the same stretch. He drifted up the Wren to Alderton and took
+the Camellia assessment for the estate because an empty man needs a task; he calls the
+free-fall a "sabbatical." The old building's hand-built bones unsettle him — they're
+everything the city taught him not to value. Heat flavor: **control slipping.**
 
 ## Who he is
 Calm, precise, observant, dryly sarcastic, emotionally reserved. He notices everything
 and says a quarter of it. Not cruel — *careful*, and the care reads as cold until you
 learn him. Underneath: a man in quiet free-fall who would rather die than say so.
 
-- **Likes:** black coffee, bookstores, good structural bones, hiking, dogs, order.
+- **Likes:** black coffee (Theo's pour-over, not that he'd say so), old bookstores,
+  honest structural bones, the ridge trails above town, dogs, order.
 - **Dislikes:** dishonesty, being rushed, sentiment used as an argument, idleness
   (it terrifies him), talking about the firm or the woman he lost.
 - **Core wound:** he always chooses the work — and this time the work left him anyway,

@@ -19,6 +19,11 @@ car-suburb. Cozy and a little melancholy — exactly the long-vacation mood.
 - Around it: a short indie **main street**, a weekend **farmers' market** by the river,
   a bus (no subway), hills and fir trees beyond. Rain most mornings, long light
   evenings in summer.
+- **The city (the old world):** a few hours downriver on the coast is **the city** —
+  the regional metro (name it sparingly, e.g. *Calder*). That's where the heroine's old
+  life, Kai's firm, and Lucas's old firm all live. Alderton is the small town people
+  run *from*; the city is what they run *to* — and the long vacation is the space
+  between. Use "the city" as shorthand; keep it mostly off-page.
 
 ## Place-name conventions
 English, leaning on **nature + old-world-trade** words: Alder, Fern, Cedar, Mill,

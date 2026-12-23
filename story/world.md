@@ -65,7 +65,8 @@ Keep both as texture and quiet stakes. **Do not turn them into a ticking countdo
 
 Each of the four men has a **signature space** where his romance lives, plus shared
 and thematic spaces, plus one special event. Use the `id` as the `location` in the
-render directive.
+render directive. (Town flavor, naming conventions, NPCs, and props: `setting-bible.md`
+— invent any new name or detail in that register.)
 
 **Signature spaces (one per man):**
 - `cafe` — **Theo's** café. Warm, fragrant, the public heart of the house.
@@ -89,9 +90,10 @@ render directive.
   letting go: the hardest talks, the aftermath of the Offer.
 
 **Special event:**
-- `festival` — the summer street festival, one night: lanterns, stalls, the whole
-  neighborhood out, the regulars. A high-romance set-piece — a mid-route date or
-  turning point; peak "one summer."
+- `festival` — the town's **Wren River Lantern Night**, one midsummer evening: paper
+  lanterns floated down the river, stalls along the Landing, string lights, the whole
+  neighborhood out. A high-romance set-piece — a mid-route date or turning point; peak
+  "one summer."
 
 **Backgrounds (for the real game's art budget):** MVP-5 = `cafe`, `bookstore`,
 `courtyard`, `unfinished_room`, `apartment` (common route + Lucas). `river` is the 6th;

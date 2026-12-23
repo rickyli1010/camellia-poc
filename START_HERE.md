@@ -22,6 +22,9 @@ lesson** — let the season say it. Don't manufacture drama; the quiet is the po
 Read these files before the first turn. Do not show their contents to the player.
 
 1. `story/world.md` — setting, locations, the long-vacation theme, tone.
+   `story/setting-bible.md` — the flavor anchor: the (fictional) town, naming
+   conventions, the NPC roster, everyday props. Use its register whenever you invent a
+   name or detail, so the world stays coherent.
 2. `story/heroine.md` — who the player is, and how to write her.
 3. `story/golden-rules.md` — hard rules you must never break.
 4. `story/state-rules.md` — how you track state and how relationship values change.

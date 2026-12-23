@@ -1,0 +1,3 @@
+# Each player starts fresh — don't commit playthrough saves or feedback.
+saves/*
+!saves/.gitkeep

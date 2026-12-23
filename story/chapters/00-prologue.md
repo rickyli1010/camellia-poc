@@ -38,6 +38,9 @@ run out of road. Stay a bit. The Camellia's good at waiting."). Don't underline 
 ➡️ Continue to `01-the-first-days.md`.
 
 ## Notes
+- **Theo is the first of the four** — met here, on Day 1, because she walks into his
+  café. The other three (Lucas, Kai, Elias) come one at a time over Days 2–4 in
+  Chapter 1, for natural reasons; don't introduce them in the prologue.
 - Set everyone at Trust 10 / Affection 5.
 - Flag `learned_grandmother_name: Rosa`.
 - Plant, don't explain: a photo in the bookstore of a younger Rosa under the camellia

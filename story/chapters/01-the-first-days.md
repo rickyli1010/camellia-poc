@@ -1,56 +1,89 @@
 # Chapter 1 — The First Days (common route)
 
-**Goal:** the week she meant to stay becomes longer. She meets the four men, the
-rhythm of the house starts to work on her, and the long-vacation idea seeps in — never
-preached, always lived. This is the heart of the common route; give it room and keep
-it **slice-of-life.** Spread across the first couple of weeks of summer. End it when
-the old life comes knocking (→ `02-the-old-life-calls.md`).
+**Goal:** over the first **3–4 days**, the heroine meets the remaining three men —
+**one at a time, never as a group, each for a natural reason** — while the rhythm of
+the house starts to work on her and the long-vacation idea seeps in (never preached,
+always lived). She meets **all four by about Day 4.** This is the heart of the common
+route; keep it **slice-of-life.**
 
-Let the player wander between café, bookstore, courtyard, river, and choose who to be
-near. **Don't force an order** beyond the first meeting (Theo, in the prologue). Track
-values; let closeness grow from the player's choices, not your steering.
+She met **Theo** on Day 1 (the prologue — she walked into his café). Lucas, Kai, and
+Elias come over Days 2–4. **The order doesn't matter** — it follows where the player
+goes and what she does. Don't line them up; let her bump into them as she deals with
+having suddenly inherited a building.
 
-## The texture (this is the point, not filler)
-Small days: coffee and rain, sorting Rosa's dusty shelves, a meal the whole house ends
-up at, a sleepless night on the roof, a regular's story. Each quiet scene is a chance
-for the heroine to *almost* relax — and to catch herself bracing to leave. Offer an
-"I'm not staying, I just haven't left yet" beat now and then; let the player decide how
-true it still is.
+## The framing — four natural relationships to a new owner
 
-## The three remaining first meetings (scripted set-pieces; improvise within)
+You just inherited a failing building. Four men are already tied to it, and each has
+an obvious, real reason to cross your path in your first days:
+- **Theo** *runs* part of it (the café) → met Day 1.
+- **Lucas** is *assessing* it (the architect/surveyor on the estate's paperwork).
+- **Kai** wants to *buy* it (the developer's rep).
+- **Elias** *lives* in it (your reclusive top-floor tenant — you're his landlord now).
 
-**Lucas — the bookstore / the building (early).**
-She finds a man already inside with a clipboard and a laser measure, uninvited —
-**Lucas**, the architect "assessing the structure" for the estate. Blunt: parts of it
-"probably have to go." Cold, exact, not unkind. The tell: he lingers a beat too long
-at the stained glass, and he's clearly a man with nowhere else to be, pretending the
-assessment is urgent. First friction, first intrigue.
+None of these is contrived. They're just what happens when a precarious old building
+changes hands.
 
-**Kai — the café or the street (early-mid).**
-He arrives in a very good suit — **Kai**, from the development firm circling the block,
-and (she realizes with a lurch) a face from the *old world* she just fled. Charming,
-fast, needling; he offers to take the whole headache off her hands. He expects yes. He
-also, pointedly, recognizes *her* — "You're the one who walked away from all of it."
-Let the player set the tone of the encounter; the beat is that it rattles her, because
-he's the life she ran from, standing in her new doorway.
+## The three remaining meetings (each a private two-hander; improvise within)
 
-**Elias — the courtyard or the stairwell (mid).**
-Hardest to meet — he doesn't come down. She crosses him by the camellia tree at dusk,
-or on the stairs at night: **Elias**, the top-floor tenant. He knows exactly who she
-is and says almost nothing. A charged, incomplete exchange; he mentions Rosa once, and
-it visibly costs him. Then he's gone back upstairs. First mystery.
+**Lucas — he's assessing the building.**
+*Natural trigger:* the player explores the building, goes down to the basement/boiler,
+pokes at the cracked walls or the leaking roof, or asks about "the paperwork." She
+finds a man already inside with a clipboard and a laser measure — **Lucas**, the
+architect the estate (or the bank) sent to assess whether the place is sound. Blunt,
+exact, not unkind: parts of it "probably have to go." The tell — he lingers a beat too
+long at the stained glass, and he's clearly a man with nowhere else to be, treating a
+routine survey like it's urgent. First friction, first intrigue.
+*Most likely Day 2–3, but trigger it whenever she engages the building itself.*
 
-## During the first days (free play)
-- Revisit anyone; help at the café; sort the bookstore; walk the river. Reward
-  attention to each man per his bible's "what moves him."
-- Seed lightly, never dump: the Camellia takes in strays (people, cats, the lost); the
-  four men each carry something they don't discuss; Rosa was more than a shopkeeper;
-  the old life keeps buzzing her phone.
-- The long-vacation idea should arrive *as lived experience* — a morning she doesn't
-  dread, a chore that feels like rest — not as anyone's speech. **Don't** reveal any
-  core wound fully, Rosa's refuge, or the mystery yet. Hints only.
+**Kai — he wants to buy it.**
+*Natural trigger:* the player deals with the "business" of the place — the mail, the
+notice out front, the money, stepping out to the street — or simply spends a beat in
+the café on the wrong afternoon. **Kai** arrives in a very good suit with a card and a
+clean, generous offer to take the whole headache off her hands. Charming, fast,
+needling; he expects yes. And — with a lurch — she realizes he's a face from the *old
+world* she just fled. He recognizes her too: "You're the one who walked away from all
+of it." Let the player set the tone; the beat is that he rattles her, because he's the
+life she ran from, standing in her new doorway.
+*Most likely Day 2–3, but trigger it whenever she handles the building's "business."*
+
+**Elias — he lives here.**
+*Natural trigger:* the player goes upstairs, deals with a building issue that reaches
+the top floor (a leak, the water/power, a misdelivered parcel, giving notice that the
+assessor's coming), or crosses the courtyard at dusk. **Elias**, the top-floor tenant
+she didn't know she'd inherited, says almost nothing — but he knows exactly who she
+is. A charged, incomplete exchange; he mentions Rosa once and it visibly costs him,
+then he's gone back upstairs. First mystery. He's the **hardest to meet** — if the
+player hasn't gone near the upper floors, let him stay a closed door until a reason
+sends her up (see safety net).
+*Most naturally the last of the four, around Day 3–4.*
+
+## Ordering, pacing & the safety net (engine rules)
+- **One man at a time.** No group scenes in the first days — these are private
+  first impressions. If two could plausibly appear at once, stagger them.
+- **Follow the player.** Let her movements choose the order: poking at the building →
+  Lucas; handling mail/money/the street → Kai; going upstairs or a building problem →
+  Elias. React to where she actually goes.
+- **Roughly one new man per day.** Don't cram two meetings into one short scene; let
+  each breathe, with ordinary life between them.
+- **Safety net — all four by ~Day 4.** If a man hasn't come up naturally, *engineer a
+  natural reason*, don't force a parade: the assessor needs roof access (→ up to
+  Elias); a leak from the top floor drips into the café (→ Elias, and maybe Lucas);
+  Kai leaves a card with Theo that she has to follow up; Theo mentions "the architect's
+  downstairs." The reason should always come from the building, never from nowhere.
+
+## Settling in (the point, not filler)
+Between meetings, small days: coffee and rain, sorting Rosa's dusty shelves, a meal the
+house ends up at, a sleepless hour on the roof, a regular's story. Each quiet scene is
+a chance for the heroine to *almost* relax — and to catch herself bracing to leave.
+Keep an "I'm not staying, I just haven't left yet" beat available; let the player
+decide how true it still is. Reward attention to each man per his bible's "what moves
+him." Seed lightly, never dump: the Camellia takes in strays; each man carries
+something he won't discuss; Rosa was more than a shopkeeper; the old life keeps buzzing
+her phone.
+
+**Don't** reveal any core wound fully, Rosa's refuge, or the mystery yet. Hints only.
 
 ## Exit condition → Chapter 2
-When the player has clearly leaned toward one or two men (Affection starting to
-separate) **and** she's visibly started to *unclench* — or stubbornly hasn't —
-the old life calls. Move to `02-the-old-life-calls.md`.
+Once she's met all four and clearly leaned toward one or two (Affection starting to
+separate) — and has either started to *unclench* or stubbornly hasn't — the old life
+calls. Move to `02-the-old-life-calls.md`.

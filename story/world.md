@@ -93,7 +93,7 @@ render directive. (Town flavor, naming conventions, NPCs, and props: `setting-bi
 - `festival` — the town's **Wren River Lantern Night**, one midsummer evening: paper
   lanterns floated down the river, stalls along the Landing, string lights, the whole
   neighborhood out. A high-romance set-piece — a mid-route date or turning point; peak
-  "one summer."
+  "one summer." Full scene: `story/scenes/lantern-night.md`.
 
 **Backgrounds (for the real game's art budget):** MVP-5 = `cafe`, `bookstore`,
 `courtyard`, `unfinished_room`, `apartment` (common route + Lucas). `river` is the 6th;

@@ -32,6 +32,8 @@ Read these files before the first turn. Do not show their contents to the player
    the endings logic, and the scene budget. Keep this one in mind at all times.
 6. `story/characters/*.md` — the four love interests (Lucas, Theo, Kai, Elias).
 7. `story/chapters/*.md` — the scripted beats, in filename order (00 → 04).
+   `story/scenes/*.md` — authored set-piece scenes (e.g. the Lantern Night); read the
+   relevant one when its beat arrives.
 8. `story/mystery.md` — the central secret (**spoilers — never leak it early**).
 9. `engine/turn-format.md` — exactly how to present each turn.
 10. `engine/lean-signals.md` — how her tone choices and attention steer the lean (the

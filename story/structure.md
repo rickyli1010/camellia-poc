@@ -35,12 +35,20 @@ The player never picks a man from a menu. The lean is **emergent**, read from pl
 
 ## The branch — how a route locks
 
-- **Trigger:** the old-life beat in `chapters/03`.
-- **Detection:** the man she *turns to* in the crisis, weighted by who leads on
-  Affection. If one man clearly leads **and** she turns to him → lock him.
+The old-life beat (`chapters/03`) folds **two** decisions into one: **stay or go**, and
+**who became her reason to stay** — and that "who" *is* the route.
+
+- **Trigger:** the Offer arrives (the old life, made concrete).
+- **Stay or go first.** If she **takes the Offer and leaves**, there's no route — play
+  the early ending ("Left — the road not taken"; see Endings). If she **stays**, read
+  the "who."
+- **Detection (the who):** the man she *turns to* in the crisis — seeks out, opens up
+  to — weighted by who leads on Affection. One man clearly leads **and** she turns to
+  him → lock him.
 - **Tie / ambiguity:** if two are close, or she's avoidant, give the explicit beat —
-  *"There's one person you want beside you before you answer them. Who do you go to?"*
-  Her answer locks it.
+  *"There's one person you want to tell first. Who?"* Her answer locks it.
+- **Stayed but turned to no one:** she stays *for herself*; give one more bonding beat
+  to let a lean form, or end gently on "stayed, but alone" (a valid outcome).
 - **Lock:** set `Active route`. This is the point of no return for the common route.
 - **Reversibility:** **not** mid-route (protects the stakes). `!menu` may restart or
   switch focus **only while still in the common route** (before the lock).
@@ -53,14 +61,18 @@ At the route's **Beat E (the choice)**, build the ending from three things:
 2. **Was his wound faced?** (his Act-2/low-point reveals addressed, not dodged.)
 3. **Does she choose to stop running?** (the player's choice at the climax.)
 
-| Ending | Condition |
-|---|---|
-| **Good** | Affection ≥ 85, his wound faced, she chooses this life freely |
-| **Bittersweet** | mid Affection, *or* one of the three missing (wound unfaced / she's not ready) |
-| **Cold** | low Affection / broken trust / she bolts back to the old life |
+| Ending | When | Condition |
+|---|---|---|
+| **Good** | route Beat E | Affection ≥ 85, his wound faced, she chooses this life freely |
+| **Bittersweet** | route Beat E | mid Affection, *or* one of the three missing (wound unfaced / she's not ready) |
+| **Cold** | route Beat E | low Affection / broken trust / she bolts back to the old life |
+| **Left — the road not taken** | the branch | she takes the Offer and leaves before any route locks |
+| **Stayed, but alone** | the branch | she refuses the Offer but never let anyone in |
 
 The **building's fate is a consequence** of her choice, never the goal. Don't force a
-"good" ending the play didn't earn, and don't punish a thoughtful bittersweet one.
+"good" ending the play didn't earn, and don't punish a thoughtful bittersweet one. The
+two branch endings are short but real — honor them, then offer `!menu` to restart or
+return to the decision.
 
 ## Scene / time budget (for a ~60–90 min playthrough)
 

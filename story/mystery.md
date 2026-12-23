@@ -1,12 +1,14 @@
 # The Mystery — Rosa's refuge  🔒 SPOILERS · never leak early
 
-> **[DRAFT — placeholder for the author to approve or replace.]** A complete,
-> workable version so the POC can reach a real ending. Swap it freely.
+> **Canonical — locked.** This is the story's answer. All four routes' endings and
+> **Elias's route** (`story/routes/elias.md`) depend on it. Reveal it in layers, never
+> early; the full truth and the letter land only on/near a route's climax (deepest, and
+> complete, on Elias's).
 
-This is the quiet answer to *why did Rosa leave the Camellia to **you**?* — demoted
-from "the plot" to a gentle undercurrent, but it's what gives the ending its meaning.
-Reveal it **gradually**; the full truth lands only late (deepest on Elias's route).
-Golden rule #4: never dump it early.
+This is the quiet answer to *why did Rosa leave the Camellia to **you**?* — a gentle
+undercurrent, not "the plot," but it's what gives every ending its meaning. (It is
+distinct from the surface *pull* — the developer circling, the money — which is B-plot
+texture in `world.md`, not the secret.) Golden rule #4: never dump it early.
 
 ## The truth (in layers, outermost first)
 
@@ -37,6 +39,16 @@ her, and about what this place does for people. Giving you the letter is him fin
 > about nothing. Rest here as long as you need. Then live — because you chose it, not
 > because the choosing was made for you. That's all I ever wanted for any of us.
 > — Rosa"*
+
+## When each layer surfaces (the reveal schedule)
+- **Layer 1 (refuge):** hinted across the common route; half-known by the Settling;
+  spoken plainly around a route's **Beat D**.
+- **Layer 2 (why you):** mid-late, around **Beat D**, reframing the choice from "save a
+  building" to "will either of you let yourself land."
+- **Layer 3 (the letter):** the **climax** — only on/near **Beat E**. *Fully* only on
+  **Elias's route** (he holds it; gated **Trust ≥ 70**, and giving it is his arc's
+  turning point). On the other three routes it can arrive second-hand as the final grace
+  note — Elias hands it to her, or the lawyer **Dev Patel** does, once she's chosen.
 
 ## How it threads each route
 - **Lucas:** the man who can't stop meets the place built for stopping. His arc and

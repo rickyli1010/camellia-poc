@@ -6,11 +6,11 @@ slice-of-life rhythm, and the long-vacation theme. Runs across the rest of the s
 Aim to reach an ending in a ~60–90-minute playthrough — don't stall, but don't rush
 the quiet either; the quiet is the romance. (Ending logic: `structure.md` → "Endings.")
 
-**Full route files:** `story/routes/<man>.md` — the concrete arc for each man
-(**Lucas, Kai, and Theo are written end-to-end** — `story/routes/lucas.md`,
-`story/routes/kai.md`, `story/routes/theo.md`; Elias follows the same template). After
-the branch, read the active route's file and run it; the shared spine and per-route
-flavor below are the common frame.
+**Full route files:** `story/routes/<man>.md` — the concrete arc for each man.
+**All four are written end-to-end** — `story/routes/lucas.md`, `story/routes/kai.md`,
+`story/routes/theo.md`, `story/routes/elias.md` (Elias's *is* the mystery; see
+`story/mystery.md`). After the branch, read the active route's file and run it; the
+shared spine and per-route flavor below are the common frame.
 
 Every route is a duet of two stuck people: **his** kind of stuck and **her** instinct
 to run. They heal the same wound from opposite sides. Respect the romance gates in

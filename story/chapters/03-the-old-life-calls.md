@@ -1,9 +1,10 @@
-# Chapter 2 — The Old Life Calls (common → branch)
+# Chapter 3 — The Old Life Calls (the branch)
 
 **Goal:** the real test of the whole story arrives — *will she stop running, or bolt
 back to forcing her life?* The old world reaches into the Camellia and offers her
-everything back. Facing it, she turns to one man — and the route locks. This is the
-hinge. Roughly a few weeks in.
+everything back. Facing it, she turns to one man — and the route **locks**. This is
+the hinge. (Branch lock/tie/reversibility rules live in `structure.md` → "The branch";
+this chapter is the narrative.)
 
 ## Beats
 
@@ -22,7 +23,7 @@ developer / money pressure on the Camellia is here too, raising the cost of stay
 but keep it texture, not a countdown.
 
 **Beat 3 — four reactions (she seeks out whoever she wants).**
-Each man responds in character, and each response is a doorway into his route:
+Each man responds in character, and each response is the doorway into his route:
 - **Lucas** says the practical thing ("Take the offer. It's the correct move.") — and
   then, almost against himself, keeps working late on the repairs anyway, as if daring
   her to have a reason to stay.
@@ -37,14 +38,15 @@ Each man responds in character, and each response is a doorway into his route:
 ## The branch (set `Active route`)
 She commits by **who she wants beside her when she decides** — who she turns to in the
 pull of the old life. Lock the route when one man's Affection clearly leads *and* the
-player leans into his thread. If it's genuinely ambiguous, give an explicit beat:
-"There's one person you want to talk to before you answer them. Who do you go to?"
+player leans into his thread. If it's genuinely ambiguous, give the explicit beat:
+*"There's one person you want to talk to before you answer them. Who do you go to?"*
+Her answer locks it. (Full detection/tie/reversibility rules: `structure.md`.)
 
 Once set:
 - Write `Active route: <name>` to the save.
 - The other three recede to supporting roles (consistent if they appear; Kai keeps
   being the voice of the old life on non-Kai routes).
-- ➡️ Continue with that man's arc in `03-routes.md`.
+- ➡️ Continue with that man's arc in `04-routes.md`.
 
 ## Notes
 - This is the last common beat. From here the story is *his* — and hers.

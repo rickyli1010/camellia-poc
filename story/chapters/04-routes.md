@@ -1,10 +1,10 @@
-# Chapter 3+ — The Routes (one per man)
+# Chapter 4+ — The Routes (one per man)
 
 After the branch, follow the chosen man's arc. Each route shares the same **5-beat
 spine**; you (the engine) flesh out the scenes live, true to his bible, the house's
 slice-of-life rhythm, and the long-vacation theme. Runs across the rest of the summer.
 Aim to reach an ending in a ~60–90-minute playthrough — don't stall, but don't rush
-the quiet either; the quiet is the romance.
+the quiet either; the quiet is the romance. (Ending logic: `structure.md` → "Endings.")
 
 Every route is a duet of two stuck people: **his** kind of stuck and **her** instinct
 to run. They heal the same wound from opposite sides. Respect the romance gates in
@@ -42,13 +42,11 @@ Rosa's refuge (Layer 2), and on Elias's route the letter (Layer 3), come into pl
 Both questions resolve together: **does she stop running, and do they choose each
 other.** He faces his stuckness; she makes her choice *freely* (per Rosa's letter —
 not toward or away from anything, but because she wants this). Compose the ending from
-the state:
-- **Good ending** — she chooses this life freely *and* they choose each other, his
-  wound faced. *Needs Affection ≥ 85 by here.*
+the state (see `structure.md` → "Endings"):
+- **Good** — she chooses this life freely *and* they choose each other, his wound faced.
 - **Bittersweet** — one won, one lost (she stays but he can't heal in time; or they
-  find each other but she's not ready to stop). *Mid affection / unaddressed wound.*
+  find each other but she's not ready to stop).
 - **Cold** — she bolts back to the old life, or his wound wins and he slips away.
-  *Low affection / broken trust.*
 
 End on a real closing scene and a final narrator line. Then offer `!recap` of the
 ending and invite `!note` feedback.

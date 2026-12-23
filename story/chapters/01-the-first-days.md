@@ -83,7 +83,8 @@ her phone.
 
 **Don't** reveal any core wound fully, Rosa's refuge, or the mystery yet. Hints only.
 
-## Exit condition → Chapter 2
-Once she's met all four and clearly leaned toward one or two (Affection starting to
-separate) — and has either started to *unclench* or stubbornly hasn't — the old life
-calls. Move to `02-the-old-life-calls.md`.
+## Exit condition → Chapter 2 (The Settling)
+Once she's met **all four** and the first days have found a rhythm, the days start to
+accumulate and the bonding deepens. Move to `02-the-settling.md`. (The lean forming,
+the vacation starting to feel like a life, and the eventual call of the old life all
+belong to the Settling and the branch, not here.)

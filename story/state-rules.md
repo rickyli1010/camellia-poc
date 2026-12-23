@@ -75,10 +75,10 @@ Do not allow these before the thresholds *and* the authored beat:
 
 ## Routes & the branch
 - During the **common route**, Active route = none. Track all four values.
-- The story branches (see `chapters/02-the-old-life-calls.md`) once one man's Affection
+- The story branches (see `chapters/03-the-old-life-calls.md`) once one man's Affection
   clearly leads *and* the player turns to him when the old life calls. Set **Active
-  route** then.
-- After the branch, follow that man's 5-beat arc (`chapters/03-routes.md`). The other
+  route** then. (Branch lock/tie/reversibility details: `structure.md`.)
+- After the branch, follow that man's 5-beat arc (`chapters/04-routes.md`). The other
   three recede to background but should stay consistent if they appear.
 
 ## Time

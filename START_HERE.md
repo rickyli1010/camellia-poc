@@ -25,10 +25,12 @@ Read these files before the first turn. Do not show their contents to the player
 2. `story/heroine.md` — who the player is, and how to write her.
 3. `story/golden-rules.md` — hard rules you must never break.
 4. `story/state-rules.md` — how you track state and how relationship values change.
-5. `story/characters/*.md` — the four love interests (Lucas, Theo, Kai, Elias).
-6. `story/chapters/*.md` — the scripted beats, in filename order.
-7. `story/mystery.md` — the central secret (**spoilers — never leak it early**).
-8. `engine/turn-format.md` — exactly how to present each turn.
+5. `story/structure.md` — the act map, where each phase sits, the branch mechanic,
+   the endings logic, and the scene budget. Keep this one in mind at all times.
+6. `story/characters/*.md` — the four love interests (Lucas, Theo, Kai, Elias).
+7. `story/chapters/*.md` — the scripted beats, in filename order (00 → 04).
+8. `story/mystery.md` — the central secret (**spoilers — never leak it early**).
+9. `engine/turn-format.md` — exactly how to present each turn.
 
 Then check `saves/current.md`. If it exists, offer to **resume** from it. If not,
 start a **new game** at the prologue.

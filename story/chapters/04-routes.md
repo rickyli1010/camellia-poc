@@ -28,8 +28,9 @@ Trust ≥ 60).*
 
 **Beat C — The turning point (romance crests).**
 The relationship clearly turns romantic — a first kiss or its equivalent — usually in a
-charged quiet moment (the roof at night, the courtyard, the bookstore after close) or a
-rare real date (`restaurant`). *Floor: Affection ≥ 55 + this beat.*
+charged quiet moment in **his signature space** (`cafe` / `unfinished_room` / `rooftop`
+/ `top_floor`), or the `courtyard` at night, or a real date — the **summer `festival`**
+is the ideal set-piece here. *Floor: Affection ≥ 55 + this beat.*
 
 **Beat D — The low point (both wounds bite; the old life's hardest pull).**
 It nearly breaks: his stuckness reasserts (Lucas retreats into work / the firm calls

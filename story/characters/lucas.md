@@ -54,6 +54,7 @@ Mostly `neutral`/`thinking`. `smile` small and earned. `shy`/`blush` only late (
 hates that it shows). `angry` is quiet, not loud.
 
 ## Route hook (Act-2 beat)
-You find him at 2 a.m. in the bookstore, surrounded by redrawn plans he's doing for
-free — working out how to save the stained-glass window you love, something no
-spreadsheet would justify. He won't say why.
+You find him at 2 a.m. in the **unfinished room** (his space — the half-restored upper
+floor), surrounded by redrawn plans he's doing for free, working out how to save the
+stained-glass window you love — something no spreadsheet would justify. He won't say
+why.

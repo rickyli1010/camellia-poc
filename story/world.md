@@ -37,7 +37,8 @@ people here eat together, know each other's silences, and quietly look after who
 washes up. It has:
 - a **café** on the ground floor (Theo's) — the warm social heart,
 - a **used bookstore** beside it (your grandmother's, now yours),
-- **rooms / apartments** above (one is now yours; the top floor is Elias's),
+- **rooms / apartments** above (one is now yours; a half-restored upper room is where
+  Lucas works; the book-choked top floor is Elias's),
 - a small **courtyard** out back with an overgrown camellia tree the place is named
   for.
 
@@ -61,13 +62,41 @@ instinct to flee the vacation:
 Keep both as texture and quiet stakes. **Do not turn them into a ticking countdown.**
 
 ## Locations (where scenes happen)
-- `cafe` — Theo's café. Warm, fragrant, the heart of the house.
-- `bookstore` — Rosa's used bookstore. Dusty, quiet, full of her things.
-- `apartment` — your room in the building. Spare; her old furniture.
-- `courtyard` — the back garden and the camellia tree. Private, a little wild.
-- `park` — the riverside path just outside. For walks and harder talks.
-- `restaurant` — a small bistro two streets over. The "date" spot.
-- `rooftop` — the Camellia's roof. The whole neighborhood and the sky. (Kai's turf.)
+
+Each of the four men has a **signature space** where his romance lives, plus shared
+and thematic spaces, plus one special event. Use the `id` as the `location` in the
+render directive.
+
+**Signature spaces (one per man):**
+- `cafe` — **Theo's** café. Warm, fragrant, the public heart of the house.
+- `unfinished_room` — **Lucas's** space: the half-restored upper floor — scaffolding,
+  his drafting table, the stained-glass window, drawings pinned to bare plaster. A
+  *work in progress*, like him.
+- `rooftop` — **Kai's** turf. The whole neighborhood and the old world spread out
+  below, city lights, sky. Ambition and escape.
+- `top_floor` — **Elias's** apartment. Book-choked, rain on the skylight, the best view
+  in the building, an unfinished manuscript. The recluse's tower — and where the
+  mystery lives. (Distinct from *your* apartment.)
+
+**Shared & thematic spaces:**
+- `courtyard` — the back garden and the camellia tree. The emotional center — the
+  thing that blooms; Rosa's presence; quiet turning points.
+- `bookstore` — Rosa's used bookstore. Dusty, full of her things; where you sort the
+  past (and find a manuscript page in Elias's hand).
+- `apartment` — your room (Rosa's old one). Spare, her furniture — slowly becoming
+  *yours.*
+- `river` — the riverside path and the old boathouse just outside. Time passing,
+  letting go: the hardest talks, the aftermath of the Offer.
+
+**Special event:**
+- `festival` — the summer street festival, one night: lanterns, stalls, the whole
+  neighborhood out, the regulars. A high-romance set-piece — a mid-route date or
+  turning point; peak "one summer."
+
+**Backgrounds (for the real game's art budget):** MVP-5 = `cafe`, `bookstore`,
+`courtyard`, `unfinished_room`, `apartment` (common route + Lucas). `river` is the 6th;
+`festival` a stretch set-piece; `rooftop` and `top_floor` come online with Kai's and
+Elias's routes.
 
 ## The four men (full bibles in `characters/`) — four kinds of "stuck"
 - **Lucas**, 27 — burned-out architect, can't stop working with nothing to work on.

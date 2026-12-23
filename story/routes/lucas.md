@@ -159,3 +159,91 @@ ending and invite `!note` feedback.
   camellia tree (roots / staying), the unfinished room (a life in progress).
 - Respect fade-to-black (golden rule #8). Any intimacy after Beat C stays suggestive,
   gated at Affection ≥ 70 and only after the wound (Beat B) is faced.
+
+---
+
+## More events (connective scenes — slot into the beat windows)
+
+Optional scenes that deepen the route *between* the five fixed beats, using the town.
+Run the ones that fit the player's pace and where she's spending time; each is true to
+Lucas's grain (honesty, restraint, care expressed as *usefulness*) and nudges
+Trust/Affection per `state-rules.md`. **Don't run them all in one playthrough** — pick
+what the rhythm wants, and let her choices steer which.
+
+### During Beat A (the repairs / getting closer)
+
+**E1 · Supply run — `hardware_store`.** They go to Sorensen's for fittings. Lucas is
+unexpectedly easy here, fluent in joists and fixtures; **Sal** treats her like she
+already belongs. Lucas quietly puts her half on his own tab and won't discuss it.
+> LUCAS [neutral] "Don't. It's a rounding error." *(It is not a rounding error.)*
+
+Shows he expresses care as *usefulness*, never words. Trust + (small).
+
+**E2 · The coffee he won't accept — `cafe`.** A running bit: Theo keeps comping Lucas's
+coffee; Lucas keeps leaving exact change. She notices the man literally cannot be
+*given* something.
+> LUCAS [thinking] "If I let him buy the coffee, next it's dinner, then it's a life.
+> …I'm fine with the coffee." A beat. "It's good coffee. Don't tell him I said that."
+
+A small window into the wound. Affection + if she reads it kindly rather than teasing.
+
+**E3 · The dog that likes him — `courtyard` / the street.** A neighborhood dog (Walt's)
+warms only to Lucas, who claims to be annoyed and is visibly not. (Dogs are the one
+thing he doesn't guard against.)
+> LUCAS [smile, caught] "It's structural. Dogs trust load-bearing people."
+
+Warm, humanizing. Affection +.
+
+### Between Beat A and B (deepening, pre-wound)
+
+**E4 · The ridge trail — `ridge_trail`.** He takes her up "to see the roofline" — an
+excuse. The town laid out below, the Wren bright through the firs. Talking uphill, side
+by side, no eye contact, he comes the closest yet to the truth — then stops at the edge
+of it.
+> LUCAS [thinking] "You can see everything wrong with a town from up here. Also
+> everything worth keeping. …People forget to come up."
+
+Trust +; sets up Beat B. (The talk-without-eye-contact is why the ridge suits him.)
+
+**E5 · 2 a.m. at the Kettle — `diner`.** After a brutal work night they wash up at the
+all-night diner. Exhaustion does what charm can't: the guard slips, and for the first
+time he *laughs* — startled by it.
+> LUCAS [laugh] "I haven't been awake at this hour for a reason I liked in… a while."
+
+Affection + (notable — his first real laugh is a milestone).
+
+### During Beat B (the wound)
+
+**E6 · Cleaning the stained glass — `unfinished_room`.** They wash years of grime off
+the window; light comes through colored for the first time in who-knows. Reluctantly,
+he says what it means.
+> LUCAS [neutral] "A window's the one part of a building that admits it needs the
+> outside. Everything else pretends it's self-supporting." *(He isn't talking about the
+> window.)*
+
+Pairs with / precedes the 2 a.m. redraw hook. Trust/Affection +.
+
+**E7 · Rosa's drawings — `bookstore`.** They find Rosa's own notes on the building — she
+kept it deliberately half-finished, *alive*, always adding, never completing. The exact
+opposite of how Lucas builds, and it rattles him (foreshadows the refuge, and the Good
+ending's "some things are better a little unfinished").
+> LUCAS [thinking] "She never finished it on purpose. …That's either genius or
+> malpractice. I genuinely can't tell." *(He's starting to tell.)*
+
+### Around Beat D (the low point)
+
+**E8 · The platform — `depot`.** When the firm calls and her Offer pulls, they end up at
+Alderton Station — bags, the city-bound line, the cold rehearsal of a goodbye neither
+wants. The threshold made literal; the warmth shut; the hand pulling away.
+> LUCAS [neutral] "This is the part I'm good at. Leaving before it can leave me."
+
+Heavy; deepens the low point and sets the stakes for Beat E.
+
+**E9 · What the town says — `the_heron` / `market`.** The community reacts to Lucas maybe
+leaving — **Sal**, **Marnie**, **Russ** behind the bar — showing him (and her) what he'd
+be walking out on. He pretends not to hear it. It lands anyway.
+> RUSS [neutral] "Architect's going back to the city, I hear." A pause, a poured drink.
+> "Shame. Place was starting to look like it had someone who gave a damn."
+
+Shows the stakes of staying through other eyes; no pressure on her — just the weight.
+

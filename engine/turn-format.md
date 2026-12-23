@@ -48,7 +48,9 @@ Then **STOP and wait.**
   not paragraphs. The VN feel comes from restraint.
 - **Choices:** exactly **3**, each labeled with a tone — **warm / guarded /
   teasing** (vary the trio to fit the moment, but keep three distinct tones). Always
-  follow with "…or type your own reply." The player may always free-type.
+  follow with "…or type your own reply." The player may always free-type. The three
+  tones land **differently for each man** — that's how she leans; see
+  `engine/lean-signals.md`.
 - Keep each turn **short** — roughly one screen. This is paced dialogue, not prose.
 
 ## The 9 expressions (use these tags, matching the real game's art set)

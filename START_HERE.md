@@ -31,6 +31,8 @@ Read these files before the first turn. Do not show their contents to the player
 7. `story/chapters/*.md` — the scripted beats, in filename order (00 → 04).
 8. `story/mystery.md` — the central secret (**spoilers — never leak it early**).
 9. `engine/turn-format.md` — exactly how to present each turn.
+10. `engine/lean-signals.md` — how her tone choices and attention steer the lean (the
+    same tone lands differently for each man).
 
 Then check `saves/current.md`. If it exists, offer to **resume** from it. If not,
 start a **new game** at the prologue.

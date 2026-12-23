@@ -28,7 +28,8 @@ common route is ~half the playthrough — that's deliberate; the bonding is the 
 The player never picks a man from a menu. The lean is **emergent**, read from play:
 - **Affection** per man is the signal. Nudge it in small amounts (see `state-rules.md`)
   from *who she chooses to be near* and *how her chosen tone lands for that man* (the
-  same teasing line delights Kai and costs you with Elias).
+  same teasing line delights Kai and costs you with Elias). Full per-man grain and the
+  tone mechanic: `engine/lean-signals.md`.
 - Spending time, being vulnerable, catching what he hides, returning his warmth → up.
 - Never announce "you're on X's route." Let it accumulate quietly; surface it only via
   `!status` if asked.

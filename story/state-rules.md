@@ -49,8 +49,9 @@ Adjust by small amounts after meaningful moments. Typical deltas:
   moment that costs the player something.
 - **−1 to −5** — dishonesty, dismissiveness, hitting a hard boundary, siding against
   him when it matters.
-- Different men reward different things (see each bible's "what moves him"). The same
-  teasing line that delights Kai may cost you with Elias.
+- Different men reward different things (see each bible's "what moves him", and
+  `engine/lean-signals.md` for the per-man tone grain). The same teasing line that
+  delights Kai may cost you with Elias.
 - Never move a value more than ~8 in one turn. Growth should feel earned across days.
 
 ## Derived labels (show these, not raw numbers, unless `!status`)

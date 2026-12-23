@@ -63,10 +63,11 @@ Keep both as texture and quiet stakes. **Do not turn them into a ticking countdo
 
 ## Locations (where scenes happen)
 
-Each of the four men has a **signature space** where his romance lives, plus shared
-and thematic spaces, plus one special event. Use the `id` as the `location` in the
-render directive. (Town flavor, naming conventions, NPCs, and props: `setting-bible.md`
-— invent any new name or detail in that register.)
+Each of the four men has a **signature space** where his romance lives, plus
+shared/thematic spaces, spots to go **around town**, the **nature** around it, a few
+**thresholds**, and one special event. Use the `id` as the `location` in the render
+directive. (Town flavor, naming conventions, NPCs, and props: `setting-bible.md` —
+invent any new name or detail in that register.)
 
 **Signature spaces (one per man):**
 - `cafe` — **Theo's** café. Warm, fragrant, the public heart of the house.
@@ -89,16 +90,50 @@ render directive. (Town flavor, naming conventions, NPCs, and props: `setting-bi
 - `river` — the riverside path and the old boathouse just outside. Time passing,
   letting go: the hardest talks, the aftermath of the Offer.
 
+**Around town (dates & bonding, out in Alderton):**
+- `hardware_store` — **Sorensen's**, Sal's shop across the street. Lumber, odd fixes,
+  gruff warmth. *Lucas* (supplies for the repairs); the errand that becomes a moment.
+- `the_heron` — the dive bar on the Landing. Pool table, bad karaoke, rain on the
+  glass. After-dark, looser honesty — *Kai* especially; Theo unwinding.
+- `market` — the riverside **farmers' market**, weekend mornings; every regular in town
+  (Priya, Marnie, June). *Theo* in his element; a sunlit, wandering date.
+- `record_shop` — **Wax & Wane**: crates of secondhand vinyl, a listening booth.
+  *Theo* and the music motif; a browse-and-talk date.
+- `rep_cinema` — **the Rialto**, a faded single-screen running old films — *also quietly
+  under redevelopment threat* (ties the theme in). A rainy-afternoon date for any man.
+- `diner` — **the Kettle**, the all-night place: pie, bottomless coffee, neutral ground
+  (the café is *theirs*; the diner is anyone's). 2 a.m. talks and harder conversations.
+
+**Nature (the river town around them):**
+- `ridge_trail` — the overlook trail above town: the whole valley, the Wren, firs and
+  mist. Effort + a view; a place to talk *without eye contact* — good for guarded men
+  (*Lucas*, *Elias*).
+- `boathouse` — rent a rowboat and drift the Wren (down at the `river`). Letting go,
+  literally, on the water; quiet and intimate.
+- `greenhouse` — **Fernlight Nursery** (Priya's): humid green warmth against the grey.
+  Gentle; a Rosa tie-in (the courtyard's plants came from here).
+
+**Thresholds (small but potent):**
+- `depot` — **Alderton Station**, the little train/bus stop: the edge of town and the
+  way to *the city*. Where the Offer arrives and leaving-or-staying turns literal — big
+  for Beat D, the branch, and the endings.
+- `churchyard` — the old graveyard on the hill (Rosa's grave). Somber; for grief and
+  the mystery (*Elias*, the refuge reveal). Use sparingly.
+- `ferry_bridge` — the pedestrian bridge over the Wren; a midpoint spot for charged
+  talks.
+
 **Special event:**
 - `festival` — the town's **Wren River Lantern Night**, one midsummer evening: paper
   lanterns floated down the river, stalls along the Landing, string lights, the whole
   neighborhood out. A high-romance set-piece — a mid-route date or turning point; peak
   "one summer." Full scene: `story/scenes/lantern-night.md`.
 
-**Backgrounds (for the real game's art budget):** MVP-5 = `cafe`, `bookstore`,
-`courtyard`, `unfinished_room`, `apartment` (common route + Lucas). `river` is the 6th;
-`festival` a stretch set-piece; `rooftop` and `top_floor` come online with Kai's and
-Elias's routes.
+**Backgrounds (real-game art budget — stage these; the text POC has no art cost, so use
+any freely):** MVP-5 = `cafe`, `bookstore`, `courtyard`, `unfinished_room`, `apartment`
+(common route + Lucas); then `river` + `festival`; `rooftop` + `top_floor` with Kai's
+and Elias's routes. **Core town adds (next tier):** `hardware_store`, `the_heron`,
+`market`, `ridge_trail`, `depot`, `diner`. **Flavor (as budget allows):** `record_shop`,
+`rep_cinema`, `boathouse`, `greenhouse`, `churchyard`, `ferry_bridge`.
 
 ## The four men (full bibles in `characters/`) — four kinds of "stuck"
 - **Lucas**, 27 — burned-out architect, can't stop working with nothing to work on.

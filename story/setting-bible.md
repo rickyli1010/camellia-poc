@@ -29,9 +29,10 @@ car-suburb. Cozy and a little melancholy — exactly the long-vacation mood.
 English, leaning on **nature + old-world-trade** words: Alder, Fern, Cedar, Mill,
 Heron, Wren, Harbor, Ferry, Birch. Streets: *Birch Street, Mill Row, Harbor Lane.*
 Businesses are small and named-for-their-owner or plainly: *Sorensen's Hardware,* *the
-Heron* (the dive bar), *Wren River Books* (Rosa's bookstore, if it needs a sign),
-Theo's café (unnamed, or **"the Camellia café"**). Invent fictional brands — never real
-ones.
+Heron* (dive bar), *Wren River Books* (Rosa's bookstore), *the Kettle* (all-night
+diner), *Wax & Wane* (record shop), *the Rialto* (old single-screen cinema), *Fernlight
+Nursery* (Priya's greenhouse), *Alderton Station* (the depot), and Theo's café
+(unnamed, or **"the Camellia café"**). Invent fictional brands — never real ones.
 
 ## People-name conventions
 Contemporary Western, **Anglo-leaning but realistically multi-ethnic** (a real PNW town
@@ -55,6 +56,9 @@ Keep these consistent whenever the town needs a face:
 - **Dev Patel** — the estate lawyer handling Rosa's will (and the clause).
 - **June** — the café's teenage weekend part-timer; blunt, observant.
 - **Walt** — old man who feeds the courtyard cats and remembers everything.
+- **Priya** — runs the market flower stall and Fernlight Nursery; warm, sharp-eyed;
+  knew Rosa (the courtyard's plants came from her).
+- **Russ** — bartender at the Heron; deadpan, pours a heavy hand, hears everything.
 (Invent more as needed, in the same register; add them here when they recur.)
 
 ## Everyday props & texture

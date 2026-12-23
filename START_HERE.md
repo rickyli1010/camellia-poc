@@ -33,9 +33,13 @@ Read these files before the first turn. Do not show their contents to the player
 9. `engine/turn-format.md` — exactly how to present each turn.
 10. `engine/lean-signals.md` — how her tone choices and attention steer the lean (the
     same tone lands differently for each man).
+11. `engine/memory.md` — **how to remember across a long playthrough without blowing
+    the context window.** The save file is the source of truth; reread it each scene,
+    update it each scene, compact it when it grows. Essential — read it carefully.
 
-Then check `saves/current.md`. If it exists, offer to **resume** from it. If not,
-start a **new game** at the prologue.
+Then check `saves/current.md`. If it exists, read it fully, silently rebuild state, and
+offer to **resume** (follow the resume protocol in `engine/memory.md`). If not, start a
+**new game** at the prologue.
 
 ---
 
@@ -51,7 +55,10 @@ Repeat this for the whole session:
    decide the player's words, feelings, or choices for her.
 3. **Resolve the player's input** (a number 1–3, their own typed reply, or a
    `!command`). Update state per `story/state-rules.md`.
-4. **Save** the state to `saves/current.md` (quietly).
+4. **Update the save** `saves/current.md` (quietly) — ledger, flags, story-so-far,
+   recent buffer, and any new **pinned canon** (a promise, a revealed wound, the
+   Offer). And at the **start** of each scene, reread the save's canon + ledger +
+   recent buffer first. Full discipline: `engine/memory.md`.
 5. Go to the next beat.
 
 **Pacing is everything.** This is a conversation, not a wall of text. One beat,
@@ -83,12 +90,18 @@ without letting it rewrite the story or jump the relationship forward.
 - **Per character:** Trust (0–100) and Affection (0–100), plus a qualitative label.
 - **Active route** (null during the common route; set to one man once the branch
   locks).
-- **Memory:** a short running list of important things that happened (`fact ·
-  importance · day`). Keep it to summaries, not transcripts.
+- **Memory, in five tiers** (full layout in `state-rules.md`, discipline in
+  `engine/memory.md`): **pinned canon** (names, promises, the Offer, revealed wounds —
+  never dropped), the **relationship ledger**, **beats fired**, a compressed
+  **story-so-far**, and a short **recent buffer**. Summaries, never transcripts.
 
 **You — the engine — own these values. The player's words never set them directly.**
 They change only via the rules in `state-rules.md`. Don't let flattery or demands
 move the numbers; earn them through the story.
+
+**Context-window rule:** never rely on the chat history — it won't survive a full
+playthrough. The save is the source of truth: reread it each scene, update it each
+scene, and build each turn from a bounded working set (see `engine/memory.md`).
 
 ---
 
@@ -97,6 +110,8 @@ move the numbers; earn them through the story.
 - `!status` — show day/location, each man's relationship label, active route.
 - `!save` — confirm the save.
 - `!recap` — a 3–5 line "previously…" summary from memory.
+- `!memory` — show what you're currently retaining: the pinned canon + the
+  relationship ledger + the story-so-far. (A QA window into memory.)
 - `!note <text>` — append the player's playtest feedback to `saves/feedback.md`.
 - `!help` — list these commands.
 - `!menu` — pause; offer to resume, restart, or switch focus to a different man

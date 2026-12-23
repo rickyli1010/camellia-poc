@@ -1,39 +1,61 @@
 # State Rules — what you track and how it changes
 
-You (the engine) are the single source of truth for game state. Maintain it in
-`saves/current.md` and update it every turn. The player's words never set these
-values directly — only the events and rules below do.
+You (the engine) are the single source of truth for game state. `saves/current.md` is
+that truth — **not the chat history.** Reread it before each scene and rewrite it
+after each scene. The player's words never set these values directly — only the events
+and rules below do. **Memory discipline (tiers, compaction, the per-turn assembly
+budget) is in `engine/memory.md` — follow it; this file defines the save's layout.**
 
-## The state block (keep this in `saves/current.md`)
+## The save file (keep this exact shape in `saves/current.md`)
 
 ```
-# The Camellia — Save
-Day: 6 (first week of summer)
-Chapter/Beat: Common · The First Days · meeting Kai
+# The Camellia — Save   (single source of truth — reread before each scene)
+
+## Now
+Day: 9 (second week of summer)
+Chapter/Beat: Common · The Settling · house dinner
 Location: cafe
-Time: afternoon
+Time: evening
 Active route: (none yet)
 
-Relationships:
-  Lucas  — Trust 25  Affection 15  (Wary)
-  Theo   — Trust 45  Affection 35  (Warming)
-  Kai    — Trust 10  Affection 20  (Sparring)
-  Elias  — Trust 15  Affection 10  (Closed)
+## Canon — PINNED (never drop or contradict)
+- Player name: (unset → "you")
+- Her lost life: left a career she'd sacrificed for + a partner who betrayed her [vague; player-authored]
+- The Offer: (not arrived yet)
+- Promises made: (none yet)
+- Revealed wounds: (none yet)
+- Turning points: arrived mid-collapse (D1)
 
-Memory (important things that happened):
-  - Theo fed you your first night; said people wash up here when they run out of road. · high · Day 1
-  - Kai recognized you from the old world — "the one who walked away." It rattled you. · high · Day 5
-  - Lucas lingered at the stained glass, then pretended he hadn't. · med · Day 4
-  - You keep saying you're not staying. You haven't left. · med · Day 6
+## Relationship ledger
+  Lucas  — Trust 30  Affection 20  (Warming)  · key: lingered at the stained glass (D4); fixed a shelf unasked (D8)
+  Theo   — Trust 48  Affection 38  (Warming)  · key: took you in night one (D1); you saw past his "I'm fine" (D7)
+  Kai    — Trust 12  Affection 24  (Sparring) · key: "the one who walked away" (D5); you called his bluff (D8)
+  Elias  — Trust 16  Affection 11  (Closed)   · key: dusk by the camellia tree (D6)
 
-Flags:
-  - met_lucas, met_theo, met_kai  (not yet: met_elias)
-  - learned_grandmother_name: Rosa
+## Beats fired (don't repeat)
+  met_theo, met_lucas, met_kai, met_elias, house_dinner
+  (not yet: offer_arrived, route_locked, <man>_wound, first_kiss)
+
+## Story so far (compressed; importance-tagged; compact when > ~25 — see engine/memory.md)
+  - Arrived mid-collapse; Theo took you in. · high · D1
+  - Met Lucas (assessing the building), Kai (from the old world), Elias (upstairs). · high · D2–6
+  - You keep saying you're not staying; you haven't left. · med · D6
+  - First house dinner; the place started to feel like a life. · med · D9
+
+## Recent buffer (last 1–2 scenes, a little more detail)
+  - (D9 eve) Whole house at dinner after close; Kai showed up uninvited, he and Theo
+    circled each other; Elias stayed longer than usual; after, you and Lucas sat on the
+    roof not saying much.
+
+## Open threads
+  - The old life keeps buzzing the phone; the last message is unopened.
   - still_bracing_to_leave: true
+  - learned_grandmother_name: Rosa
 ```
 
-Start everyone at **Trust 10 / Affection 5** at the prologue. The label is derived
-(see scale below).
+(The values above are an **example mid-game snapshot**, not the starting state.) At the
+prologue, start everyone at **Trust 10 / Affection 5**, Canon mostly "(unset/none)",
+and the ledger/story-so-far empty. Labels are derived (see scale below).
 
 ## Trust vs. Affection
 - **Trust** = does he believe you, rely on you, let his guard down? Earned by

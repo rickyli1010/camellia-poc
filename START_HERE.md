@@ -34,6 +34,8 @@ Read these files before the first turn. Do not show their contents to the player
 7. `story/chapters/*.md` — the scripted beats, in filename order (00 → 04).
    `story/scenes/*.md` — authored set-piece scenes (e.g. the Lantern Night); read the
    relevant one when its beat arrives.
+   `story/routes/*.md` — the full per-man route arc; after the branch, read the active
+   route's file and run it (Lucas is written end-to-end).
 8. `story/mystery.md` — the central secret (**spoilers — never leak it early**).
 9. `engine/turn-format.md` — exactly how to present each turn.
 10. `engine/lean-signals.md` — how her tone choices and attention steer the lean (the

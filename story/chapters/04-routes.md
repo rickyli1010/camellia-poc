@@ -6,6 +6,11 @@ slice-of-life rhythm, and the long-vacation theme. Runs across the rest of the s
 Aim to reach an ending in a ~60–90-minute playthrough — don't stall, but don't rush
 the quiet either; the quiet is the romance. (Ending logic: `structure.md` → "Endings.")
 
+**Full route files:** `story/routes/<man>.md` — the concrete arc for each man
+(**Lucas is written end-to-end** in `story/routes/lucas.md`; the others follow his
+template). After the branch, read the active route's file and run it; the shared spine
+and per-route flavor below are the common frame.
+
 Every route is a duet of two stuck people: **his** kind of stuck and **her** instinct
 to run. They heal the same wound from opposite sides. Respect the romance gates in
 `state-rules.md` — if the player hasn't earned a beat, give more connecting scenes

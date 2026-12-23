@@ -1,0 +1,161 @@
+# Route — Lucas Reyes ("the man who only knows how to work")
+
+The full arc, from the branch lock to the endings. Follows the shared 5-beat spine
+(`chapters/04-routes.md`) and the gates in `state-rules.md`; this file makes it
+concrete for Lucas. Improvise the connective tissue — these are the fixed beats and
+the voice, not a locked script.
+
+## The route in one breath
+Two people who both only know how to *force* their lives, healing the same wound from
+opposite sides: **Lucas has to learn to stop; she has to learn to stay.** The repairs
+to the Camellia are how they fall for each other; the city — his old firm, her old life
+— is what tries to pull them both back. His signature space is the **`unfinished_room`**
+(the half-restored upper floor, the stained glass, his drafting table). Heat flavor:
+**control slipping.**
+
+Pacing: ~5–7 scenes (see `structure.md` budget). Days span the back half of summer.
+
+---
+
+## How the route locks (from the branch, `chapters/03`)
+When the Offer comes, she goes looking for Lucas and finds him in the unfinished room,
+working past midnight. He says the correct thing — *"Take it. It's the right move."* —
+while redrawing, for free, the plans to save a building he was hired to condemn. That
+contradiction is the door. If she stays and turns to him → `Active route: Lucas`.
+
+---
+
+## Beat A — Closer: the repairs *(gate: Affection ~25+)*
+**Purpose:** the alliance and the rhythm; chemistry through competence; the first
+glimpse of his secret softness.
+
+They decide to actually try to save the Camellia — his plans are the only way the
+numbers work, so he keeps "assessing" long after the assessment is done. Days of shared
+work in the unfinished room: measuring, arguing over what's worth keeping, bad coffee at
+3 a.m., the stained glass catching the light. She learns to read him — that the cold is
+care with the volume off.
+
+Key moments:
+- A problem they crack *together* (a load-bearing wall vs. the window she loves); he's
+  visibly happier with a problem to solve than he's been all summer.
+- The secret softness surfaces and he denies it:
+  > LUCAS [neutral] "I'm not saving the tree because it's pretty. It's a root system.
+  > Structural. …Stop looking at me like that."
+- Obliquely, the first true thing: *"I took this job because I had nowhere else to be.
+  Don't make it noble."*
+
+**Flags:** `route_lucas_beatA`. **Memory:** they're saving the building together; he's
+doing unpaid work he won't explain.
+
+---
+
+## Beat B — The wound: the 2 a.m. redraw *(gate: Trust/Affection ~35+; the firm/ex talk needs Trust ≥ 60)*
+**Purpose:** he lets her *see* it. His route hook, and the confession underneath.
+
+She comes up late and finds him asleep over the drafting table, surrounded by redrawn
+plans — hours of unpaid work to keep the stained-glass window, something no spreadsheet
+would justify. When he wakes, the usual deflection fails him, and (if Trust ≥ 60) the
+wound finally comes out: the city, the project he gave everything to, the way it
+collapsed anyway — and the woman he left behind for it, who didn't wait, and shouldn't
+have.
+
+> LUCAS [thinking] "I was good at exactly one thing. So I did it, and I did it, and I
+> let everything else go quiet. …And then the thing I was good at fell down anyway, and
+> the quiet was just — quiet." A beat. "Turns out I'm not a man with a career. I'm a man
+> who needs one, or there's nothing there."
+
+The parallel lands without either of them naming it: they are the same wreck, arriving
+from opposite directions. If Trust < 60, he stops at the edge of it — "Not tonight" —
+and the beat is the *almost*, which is its own kind of close.
+
+**Flags:** `lucas_wound`. **Memory (pinned):** his wound — the city project, the woman
+he lost, *"I always choose the work, and it left me anyway."* Honor it forever after.
+
+---
+
+## Beat C — The turning point: Lantern Night *(gate: Affection ≥ 55)*
+**Purpose:** the romance crests.
+
+Run **`story/scenes/lantern-night.md`** (Lucas variation). She writes *the Camellia —
+this — him* on her lantern; in the half-second before his turns on the water she reads
+one word in his hand: **stay.** The kiss lands at the river's edge; his control, kept
+load-bearing all summer, stops being load-bearing.
+
+If Affection < 55, run the lighter Lantern Night (the almost), and crest later in the
+unfinished room instead.
+
+**Flags:** `beat_c`, `first_kiss`. **Memory (pinned):** her lantern said "stay here,"
+his said "stay."
+
+---
+
+## Beat D — The low point: the firm calls *(after Beat C)*
+**Purpose:** both wounds bite at once; the city pulls hardest; it nearly ends.
+
+His old firm offers him back — a career-making project in the city, the exact
+vindication the collapse took from him. Same week, **her** Offer makes its strongest
+pull (her old life's best version). Terrified of how much he's started to *want* a life
+here — because wanting is how you get left — Lucas reverts, worse than the start:
+
+> LUCAS [neutral] "Take your offer. I'm taking mine." The warmth is gone; the architect
+> is back. "This was a sabbatical. A nice one. But you and I both know people like us
+> don't actually stop." He can't look at the stained glass while he says it.
+
+He starts packing up the unfinished room. The save stalls because he's leaving. Both of
+them stand on the edge of running back to forcing their lives — separately.
+
+Let **Rosa's refuge (Layer 2)** surface here (via Elias, the lawyer Dev Patel, or the
+letter's shadow): *why Rosa left it to her* — a place to stop — which reframes the whole
+choice from "save a building" to "will either of you let yourselves land."
+
+**Flags:** `lucas_lowpoint`. **Memory:** he's leaving for the firm; she's weighing the
+Offer; the warmth is shut. The hand pulls away this time.
+
+---
+
+## Beat E — The choice: the endings *(climax — compose from state)*
+Both questions resolve together: **does she stop running, and does he.** The climax
+turns on each facing the wound — Lucas choosing *a life* (and her) over the next
+prestige project; her choosing to stay because she *wants* this, not because she's
+running (per Rosa's letter). Build the ending from the save:
+
+### Good ending — *"a life in progress"* — Affection ≥ 85, wound faced, she chooses to stay
+He turns the firm down — or takes it on his *own* terms, rooted here, no longer a man
+who disappears into the work. He comes back to the unfinished room before she can
+leave. The Camellia is saved, in a form that honors Rosa (the stained glass stays; so
+does the tree). They choose each other.
+> LUCAS [smile] "I did the math. On all of it." A breath. "I don't want the version of
+> my life where I was right about leaving." The window throws colored light across the
+> half-finished floor. He doesn't finish the room. "Some things are better a little
+> unfinished. …I read that somewhere. Probably lied."
+Final image: the unfinished room, deliberately left a little unfinished — a life still
+being built, together.
+
+### Bittersweet ending — *"the window stays, he doesn't"* — mid Affection, or one piece missing
+The Camellia is saved — his plans hold, the window survives — but he can't stop in time;
+he takes the firm and goes, and they part as two people who almost learned. Or the
+inverse: they choose each other, but she isn't ready to stay and leaves with the Offer,
+and he lets her, because he of all people understands running. One is won, one is lost.
+> LUCAS [sad] "You'll save it. You don't need me for the last of it." He almost says the
+> other thing. He doesn't. "…Go. Before I ask you not to."
+
+### Cold ending — *"two people who almost stopped"* — low Affection / broken trust / she bolts
+He takes the firm; she takes the Offer; the Camellia is sold to Harrow & Vance. They
+shake hands like colleagues. The last lantern of the summer is already downriver.
+Melancholy, quiet, no villain — just two people who couldn't put the work down.
+
+End on a real closing scene and a final narrator line. Then offer `!recap` of the
+ending and invite `!note` feedback.
+
+---
+
+## Route notes
+- **The other three recede** but stay consistent: Theo worries and feeds her; Elias
+  watches, knowing; **Kai** keeps being the voice/face of the old life (and, if her
+  Offer runs through his world, the one carrying it).
+- **His & her arcs rhyme** — don't resolve one without the other. The best ending needs
+  *both* of them to stop running.
+- **Symbols to reuse:** the stained glass (what's worth saving for no good reason), the
+  camellia tree (roots / staying), the unfinished room (a life in progress).
+- Respect fade-to-black (golden rule #8). Any intimacy after Beat C stays suggestive,
+  gated at Affection ≥ 70 and only after the wound (Beat B) is faced.

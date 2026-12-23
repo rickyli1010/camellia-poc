@@ -152,6 +152,10 @@ End on a real closing scene and a final narrator line. Then offer `!recap` and i
   block he came from, "the ride," the lantern he can't bring himself to write.
 - Respect fade-to-black (golden rule #8): after Beat C, suggestive only, gated Affection
   ≥ 70, and only after the wound (Beat B) is faced.
+- **Rosa's letter (second-hand grace note):** this isn't Elias's route, so the letter
+  isn't the climax — but per `mystery.md` it can arrive near Beat E as a quiet grace
+  note (Elias, or the lawyer **Dev Patel**, brings it once she's chosen), delivering
+  Rosa's *why you* — and its "you don't have to keep running" lands straight on Kai.
 
 ---
 

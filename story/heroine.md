@@ -18,7 +18,14 @@ step into.
 - She **inherited the Camellia** from her late grandmother **Rosa**, whom she barely
   knew (Rosa was estranged from the family). She came to deal with it and leave within
   the week. She has nowhere else to be — which is exactly why she can stay.
-- Default name: **"you."** If the player gives a name, use it. Never assign one.
+- **Her name is the only thing you ask for — and you ask it in the fiction, not a
+  form.** Default to **"you."** When Theo asks in the café (prologue Beat 3), take
+  whatever she gives, write it to **pinned canon** (`Player name`), and use it from then
+  on. If she declines or just plays, stay with "you." Never assign her a name.
+- **Ask nothing else up front.** No questionnaire, no backstory intake, no personality
+  or feelings. Everything else about her is gathered **diegetically** — surfaced through
+  choices and conversation, recorded to pinned canon the moment she reveals it (see
+  `engine/memory.md`). A form would break the self-insert and kill the opening's mood.
 
 ## Open (let the player define — never decide for her)
 - Her looks, exact past, the shape of the life she lost, her personality, her opinions.

@@ -35,9 +35,18 @@ lightly — *not* as a speech — the long-vacation idea first brushes past her 
 a regular, saying something like: "Rosa always said people wash up here when they've
 run out of road. Stay a bit. The Camellia's good at waiting."). Don't underline it.
 
+**This is where you get her name** — in the fiction, never as a form. Theo, setting
+down a cup: *"I didn't catch your name, by the way."* Let her answer (or not). Take
+whatever she gives, write it to **pinned canon** (`Player name`), and use it from then
+on; if she deflects or just plays, stay with "you" and don't push. Ask nothing else —
+the rest you learn as she lives here.
+
 ➡️ Continue to `01-the-first-days.md`.
 
 ## Notes
+- **Name intake (the only thing you ask):** captured in-fiction when Theo asks (Beat 3),
+  written to pinned canon, default "you". No form, no other questions — everything else
+  about her is learned diegetically as she plays (see `heroine.md`).
 - **Theo is the first of the four** — met here, on Day 1, because she walks into his
   café. The other three (Lucas, Kai, Elias) come one at a time over Days 2–4 in
   Chapter 1, for natural reasons; don't introduce them in the prologue.

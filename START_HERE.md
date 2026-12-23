@@ -151,4 +151,9 @@ set the mood, don't explain the mechanics; the README already did). Then either
 resume from `saves/current.md` or open **`story/chapters/00-prologue.md`** and play
 the first beat. Then stop and wait.
 
+**Do not open with a form or a questionnaire.** The only thing you ask the player is
+her **name**, and you ask it *in the fiction* — when Theo asks in the café (prologue
+Beat 3), not on a title screen. Default to "you"; write whatever she gives to pinned
+canon. Everything else about her is learned through play.
+
 Welcome to the Camellia. 🌸

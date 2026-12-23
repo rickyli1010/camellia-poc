@@ -1,9 +1,17 @@
 # The Camellia — a playable story (POC)
 
-A short, AI-driven **otome romance** you play in your terminal. There's no app to
-install and no account to make — you play it by letting a coding/chat AI agent act
-as the game's narrator and characters, while the *story itself* lives in the files
-in this folder.
+A short, AI-driven **otome romance** you play in your terminal.
+
+> Your whole life falls apart in a week. Broke and out of options, you retreat to a
+> tired old café-with-rooms by the river that your late grandmother left you — and the
+> people who live there, each quietly stuck in their own life, tell you the same
+> strange thing: *maybe this isn't the end. Maybe it's the long vacation life gives
+> you when you've run too hard.* Over one summer, you stop running — and fall for one
+> of four very different men.
+
+There's no app to install and no account to make — you play it by letting a coding/chat
+AI agent act as the game's narrator and characters, while the *story itself* lives in
+the files in this folder.
 
 This is an early **playtest build**. We're testing whether the story is fun, whether
 the characters feel real, and whether the branching holds together — your feedback

@@ -1,55 +1,59 @@
-# The Mystery — Rosa's secret  🔒 SPOILERS · never leak early
+# The Mystery — Rosa's refuge  🔒 SPOILERS · never leak early
 
-> **[DRAFT — placeholder for the author to approve or replace.]** This is a complete,
+> **[DRAFT — placeholder for the author to approve or replace.]** A complete,
 > workable version so the POC can reach a real ending. Swap it freely.
 
-This is the answer to *why did Rosa leave the Camellia to you, specifically?* — the
-emotional spine under all four routes. Reveal it **gradually**; the full truth lands
-only at the climax. Golden rule #4: never dump it early.
+This is the quiet answer to *why did Rosa leave the Camellia to **you**?* — demoted
+from "the plot" to a gentle undercurrent, but it's what gives the ending its meaning.
+Reveal it **gradually**; the full truth lands only late (deepest on Elias's route).
+Golden rule #4: never dump it early.
 
-## The truth (in layers, outermost revealed first)
+## The truth (in layers, outermost first)
 
-**Layer 1 — the clause (mid-story, public-ish).**
-Rosa's will has a condition. The Camellia is yours outright **only if you live in it
-and keep it open for one season — 90 days.** If you sell before then, the proceeds go
-to a neighborhood trust, not to you. So selling to Harrow & Vance wins you almost
-nothing. The choice was never really about money. Rosa made sure of that.
+**Layer 1 — the Camellia is a refuge (mid-story, half-known).**
+Rosa didn't just run a café and a bookstore. For decades she quietly ran the Camellia
+as a **place for people in the middle of their long vacation** — she took in the
+stuck, the grieving, the broken, gave them a room and a reason to get up, and let them
+rest until they could live again. Half the regulars, and Elias, are people she saved
+this way. The building isn't a business; it's a promise she kept to strangers.
 
 **Layer 2 — why you (mid-late).**
-Of everyone in the family, **you are the one who left** — who walked away from the
-life that was expected and hasn't yet found the one that's yours. Rosa saw herself in
-that. Decades ago she made the same break: she chose to stay and run this building
-instead of the future her family demanded, and it cost her all of them, including a
-daughter who never forgave her (your parent). She left the Camellia to you because
-she wanted to hand *you* the thing she had to steal for herself: **a place to stop
-running, and permission to choose a life of your own.**
+Rosa was estranged from the family because she'd once made the same break the heroine
+just did — she walked away from the life expected of her, and it cost her everyone,
+including a daughter who never forgave her (the heroine's parent). She watched, from a
+distance, the one grandchild who grew up to **run herself empty** the same way. She
+left the Camellia to *you* not as a burden to save, but as the thing she wished
+someone had handed *her*: **a place to stop, and permission to choose a life because
+you want it — not because you're running toward or away from something.**
 
-**Layer 3 — Elias and the letter (the climax, deepest on his route).**
-Elias holds a sealed letter Rosa left for you. He's kept it because giving it away
-means letting her go. The novel he can't finish is about her — about the woman who
-took in a grieving stranger and refused to let him disappear. The letter says, in
-essence:
+**Layer 3 — Elias and the letter (the climax; deepest on his route).**
+Elias holds a sealed letter Rosa left for you. He's kept it because handing it over
+means letting her go — and because the unfinished novel on his desk is secretly about
+her, and about what this place does for people. Giving you the letter is him finally
+*ending his own vacation*. The letter's heart:
 
-> *"I didn't leave you a building. I left you a choice I was never brave enough to
-> give your mother. Stay if it's yours to want. Go if it isn't. But decide it
-> because you chose it — not because someone else did. That's all I ever wanted for
-> any of us. — Rosa"*
+> *"I didn't leave you a building. I left you a place to stop. I never got one — I had
+> to steal mine, and it cost me your mother, and I have been sorry every day and sorry
+> about nothing. Rest here as long as you need. Then live — because you chose it, not
+> because the choosing was made for you. That's all I ever wanted for any of us.
+> — Rosa"*
 
 ## How it threads each route
-- **Lucas:** the clause reframes the "save vs. demolish" math — it was never about
-  the numbers; it's about whether anything is worth keeping. His wound (always
-  choosing the work) meets hers (always choosing the place).
-- **Theo:** he's the living proof of what Rosa built — the home she made for the
-  people around her. Saving the café = honoring her, and letting himself be held.
-- **Kai:** the clause blows up his deal and his worldview — the building can't be
-  bought, only *chosen*. His route is him learning that belonging isn't a weakness.
-- **Elias:** he *is* the secret. His arc and the mystery are the same arc; the letter
-  is the climax of both the romance and the story.
+- **Lucas:** the man who can't stop meets the place built for stopping. His arc and
+  Rosa's gift rhyme — choosing a life over the next project.
+- **Theo:** he's living proof of the refuge — one of the people Rosa's Camellia kept
+  alive. His healing is letting the place (and you) hold *him* for once.
+- **Kai:** the refuge is everything he refuses to believe in. Learning it's real — that
+  belonging isn't losing — is his whole route; the letter's "you don't have to keep
+  running" is aimed straight at him.
+- **Elias:** he *is* the secret. His route and the mystery are one arc; the letter is
+  the climax of both the romance and the story.
 
 ## Endings (shape, per route)
-Each route resolves two questions together: **the building's fate** and **the
-romance**. Good endings generally = the Camellia is saved *and* you and he choose
-each other, each having faced his wound (and you having chosen this life freely, per
-the letter). Weaker/bittersweet endings come from unaddressed wounds or choosing the
-deal over the place. You (the engine) compose the specific ending text from the state
-at the "big decision" beat — don't railroad; let the playthrough earn its ending.
+Each route resolves two things together: **does she stop running, and do they choose
+each other.** Good endings = she chooses this life *freely* (per the letter) and they
+choose each other, each having faced his own stuckness. Bittersweet = one is won and
+one lost (she stays but he can't; or they find each other but she's not ready to
+stop). Cold = she bolts back to the old life, or his wound wins. Compose the specific
+ending from the state at the "choice" beat — don't railroad; let the playthrough earn
+its ending. (The building's fate is a *consequence* of her choice, never the point.)

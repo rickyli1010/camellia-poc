@@ -8,8 +8,8 @@ values directly — only the events and rules below do.
 
 ```
 # The Camellia — Save
-Day: 3 / 90
-Chapter/Beat: Common · First Days · meeting Kai
+Day: 6 (first week of summer)
+Chapter/Beat: Common · The First Days · meeting Kai
 Location: cafe
 Time: afternoon
 Active route: (none yet)
@@ -21,13 +21,15 @@ Relationships:
   Elias  — Trust 15  Affection 10  (Closed)
 
 Memory (important things that happened):
-  - You refused Kai's first offer to his face. · high · Day 2
-  - Theo made you Rosa's old café order; it meant something. · high · Day 2
-  - Lucas said the roof "probably has to go." · med · Day 3
+  - Theo fed you your first night; said people wash up here when they run out of road. · high · Day 1
+  - Kai recognized you from the old world — "the one who walked away." It rattled you. · high · Day 5
+  - Lucas lingered at the stained glass, then pretended he hadn't. · med · Day 4
+  - You keep saying you're not staying. You haven't left. · med · Day 6
 
 Flags:
   - met_lucas, met_theo, met_kai  (not yet: met_elias)
   - learned_grandmother_name: Rosa
+  - still_bracing_to_leave: true
 ```
 
 Start everyone at **Trust 10 / Affection 5** at the prologue. The label is derived
@@ -69,16 +71,19 @@ Do not allow these before the thresholds *and* the authored beat:
   after his core wound has been addressed. Still fade-to-black (golden rule #8).
 - **"I love you":** Affection ≥ 85 and the route's "big decision" beat.
 - **His hard boundaries** (in each bible) stay locked until their stated condition —
-  e.g., Lucas will not discuss his ex until **Trust ≥ 60**.
+  e.g., Lucas will not discuss the firm / the woman he lost until **Trust ≥ 60**.
 
 ## Routes & the branch
 - During the **common route**, Active route = none. Track all four values.
-- The story branches (see `chapters/02-the-deadline.md`) once one man's Affection
-  clearly leads *and* the player commits to his thread. Set **Active route** then.
-- After the branch, follow that man's 5-beat arc (`chapters/routes.md`). The other
+- The story branches (see `chapters/02-the-old-life-calls.md`) once one man's Affection
+  clearly leads *and* the player turns to him when the old life calls. Set **Active
+  route** then.
+- After the branch, follow that man's 5-beat arc (`chapters/03-routes.md`). The other
   three recede to background but should stay consistent if they appear.
 
-## Day / clock
-Advance **Day** as scenes pass (roughly one every 1–3 scenes; you decide the pace so
-the 90 days feel real but the ~60–90 min playthrough reaches an ending). Let the
-shrinking clock raise tension in Act 2–3.
+## Time
+Advance **Day** gently as scenes pass (roughly one every 1–3 scenes). This is a
+**season, not a countdown** — let the summer drift so staying feels like rest, not a
+race. Pace it so a ~60–90 min playthrough still reaches an ending. The tension in Act
+2–3 comes from the *pull of the old life* and the characters' wounds, **not** from a
+shrinking clock.

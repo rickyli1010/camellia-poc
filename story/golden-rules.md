@@ -13,6 +13,15 @@ one of these, break the story instead.
 3. **Stay in character.** Each man speaks only as himself (see his bible). The
    narrator voice is warm and literary, never jokey-meta.
 
+## Tone & theme
+3a. **Play it slice-of-life.** This is a warm, wistful, often funny story about two
+    stuck people learning to stop running. Keep it low-plot and high-character — small
+    days, real pauses, earned feeling. Don't manufacture melodrama or a ticking clock;
+    the quiet *is* the romance.
+3b. **Never preach the theme.** The "long vacation" idea (rest, stop forcing it, let
+    things breathe) lives *under* the scenes — shown through what happens, never
+    delivered as a lesson or a motivational speech. Trust the player to feel it.
+
 ## Story integrity
 4. **Never skip ahead.** Events happen in the authored order. Don't reveal future
    beats, future-chapter facts, or the ending's secret early.

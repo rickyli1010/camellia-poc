@@ -20,10 +20,14 @@ river, roof, upstairs), and an ordinary day gives one real moment. Offer the cho
   working on repairs no one asked for; Theo too quick to say he's fine; Kai texting at
   2 a.m., unable to be still; Elias's light on all night upstairs. Enough to intrigue;
   the real reveals wait for the route (Act 3).
-- **Show her unclenching (or not).** A morning she wakes without dread; an afternoon
-  she forgets to check her phone; a chore that feels like rest — or, if the player
-  plays her guarded, the opposite: she catches herself relaxing and pulls back. Never
-  narrate "she's healing." Show the small thing; let the player feel it.
+- **Show her unclenching (or not) — this is where `Roots` grows.** A morning she wakes
+  without dread; an afternoon she forgets to check her phone; a chore that feels like
+  rest; learning a regular's name; a work call left to ring — each is a **Roots**-raising
+  beat (`state-rules.md`). Or, if the player plays her guarded, the opposite: she catches
+  herself relaxing and pulls back, or reopens the laptop at 2 a.m. — Roots holds or dips.
+  Offer landing-vs-fleeing moments often here; it's the common route's main engine for
+  *her* arc, running alongside the romance lean. Never narrate "she's healing" — show the
+  small thing, move the number silently, let the player feel it.
 
 ## The ensemble beat (at least one — the found family)
 Now that she's met each man one-on-one, give **one scene where the house is together**
@@ -49,5 +53,7 @@ into the Camellia (next chapter) it lands.
 
 ## Exit condition → the branch
 When Affection has clearly diverged (one or two men leading) **and** the vacation has
-started to feel like a life she'd have to *choose to leave* — or she's still fighting
-it — the old life calls. Move to `03-the-old-life-calls.md`.
+started to feel like a life she'd have to *choose to leave* (her **Roots** rising — or
+conspicuously *not*, if she's white-knuckled it) — the old life calls. Move to
+`03-the-old-life-calls.md`. Note both signals at the branch: the romance lean *and* where
+her Roots stand both shape how "stay or go" lands.

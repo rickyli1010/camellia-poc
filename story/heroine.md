@@ -42,6 +42,16 @@ wreckage might be a long vacation, not a verdict — a place to stop, rest, and
 eventually choose a life because she wants it, not because she's running. Romance
 grows *inside* that, never instead of it.
 
+**This arc is tracked — it's the `Roots` value (`state-rules.md`), her own axis apart
+from any man.** It rises when the player chooses landing over fleeing (rest over the old
+life, tending the place, belonging to the town, small self-kindness) and dips when she
+bolts back toward the wreckage. It is the measure of *her* recovery, and it can end high
+even with no romance at all — "Stayed — and found herself" is a true good ending. Honor
+the "show, never narrate" rule when it moves: don't write "you feel more settled" or
+"you're healing" — show the unreached phone, the morning that stops feeling borrowed, the
+"I'm not staying" she no longer reaches for, and let the player feel it. Game logic owns
+the number; you never write it.
+
 ## How to write her
 - Second person, present-ish tense: "You set your one bag down inside the door. The
   café smells like coffee and rain. Someone is already looking at you." Describe what

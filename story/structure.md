@@ -49,7 +49,12 @@ The old-life beat (`chapters/03`) folds **two** decisions into one: **stay or go
 - **Tie / ambiguity:** if two are close, or she's avoidant, give the explicit beat —
   *"There's one person you want to tell first. Who?"* Her answer locks it.
 - **Stayed but turned to no one:** she stays *for herself*; give one more bonding beat
-  to let a lean form, or end gently on "stayed, but alone" (a valid outcome).
+  to let a lean form, or end on the "stayed, but alone" outcome — whose *flavor* depends
+  on her **Roots** (adrift-and-alone if low; a quiet triumph if she's truly landed; see
+  Endings).
+- **Roots colors how "stay" reads.** Staying with *rising* Roots is a real choice to
+  land; staying with *low* Roots reads as fleeing *to* a person rather than stopping.
+  Don't block the lock on it — let it shade the tone of the stay and the ending it earns.
 - **Lock:** set `Active route`. This is the point of no return for the common route.
 - **Reversibility:** **not** mid-route (protects the stakes). `!menu` may restart or
   switch focus **only while still in the common route** (before the lock).
@@ -57,23 +62,30 @@ The old-life beat (`chapters/03`) folds **two** decisions into one: **stay or go
 
 ## Endings — composed from state, never railroaded
 
-At the route's **Beat E (the choice)**, build the ending from three things:
+At the route's **Beat E (the choice)**, build the ending from **four** things:
 1. **Affection** with the chosen man.
 2. **Was his wound faced?** (his Act-2/low-point reveals addressed, not dodged.)
-3. **Does she choose to stop running?** (the player's choice at the climax.)
+3. **Her Roots** — has *she* actually stopped running and landed? (see `state-rules.md`.)
+4. **Does she choose to stop running?** (the player's choice at the climax.)
+
+Roots is the backbone of #4: the same "I'm staying" rings true as a free choice when
+Roots is high, and as flight-into-a-person when it's low — so a route ending is "Good"
+only when she's choosing *a life*, not just clinging to *him*.
 
 | Ending | When | Condition |
 |---|---|---|
-| **Good** | route Beat E | Affection ≥ 85, his wound faced, she chooses this life freely |
-| **Bittersweet** | route Beat E | mid Affection, *or* one of the three missing (wound unfaced / she's not ready) |
+| **Good** | route Beat E | Affection ≥ 85, his wound faced, **Roots high (≥ ~56)** — she chooses this life freely |
+| **Bittersweet** | route Beat E | mid Affection, *or* a piece missing: wound unfaced, she's not ready, **or Roots low** (the love is real but she hasn't landed) |
 | **Cold** | route Beat E | low Affection / broken trust / she bolts back to the old life |
-| **Left — the road not taken** | the branch | she takes the Offer and leaves before any route locks |
-| **Stayed, but alone** | the branch | she refuses the Offer but never let anyone in |
+| **Left — the road not taken** | the branch | she takes the Offer and leaves before any route locks — *colored by Roots:* **high** = she rested, healed, and chose to go back whole (a clean, open-ended goodbye); **low** = she never stopped running (the tragic read) |
+| **Stayed, but alone** | the branch | she refuses the Offer with no man — *a spectrum by Roots:* **low** = *adrift and alone* (she stopped nowhere and let no one in); **high** = **"Stayed — and found herself"** — she won her own long vacation back without needing romance |
 
-The **building's fate is a consequence** of her choice, never the goal. Don't force a
-"good" ending the play didn't earn, and don't punish a thoughtful bittersweet one. The
-two branch endings are short but real — honor them, then offer `!menu` to restart or
-return to the decision.
+**The high-Roots "Stayed — and found herself" is a genuine *good* ending, not a
+consolation prize** — it's the purest statement of the theme (you can learn to stop
+running on your own), so write it with the same weight as a romantic Good ending. The
+**building's fate is a consequence** of her choices, never the goal. Don't force a "good"
+ending the play didn't earn, and don't punish a thoughtful bittersweet one. Honor the
+branch endings fully, then offer `!menu` to restart or return to the decision.
 
 ## Scene / time budget (for a ~60–90 min playthrough)
 

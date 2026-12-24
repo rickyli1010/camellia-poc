@@ -32,6 +32,10 @@ Active route: (none yet)
   Kai    — Trust 12  Affection 24  (Sparring) · key: "the one who walked away" (D5); you called his bluff (D8)
   Elias  — Trust 16  Affection 11  (Closed)   · key: dusk by the camellia tree (D6)
 
+## Her recovery (Roots) — her own arc, independent of any man
+  Roots: 34  (Catching her breath) · key: let the 9pm work call ring out (D7); started
+             keeping the café's morning list (D8); phone still buzzing, still bracing
+
 ## Beats fired (don't repeat)
   met_theo, met_lucas, met_kai, met_elias, house_dinner
   (not yet: offer_arrived, route_locked, <man>_wound, first_kiss)
@@ -54,8 +58,9 @@ Active route: (none yet)
 ```
 
 (The values above are an **example mid-game snapshot**, not the starting state.) At the
-prologue, start everyone at **Trust 10 / Affection 5**, Canon mostly "(unset/none)",
-and the ledger/story-so-far empty. Labels are derived (see scale below).
+prologue, start everyone at **Trust 10 / Affection 5**, **Roots at ~8 (Adrift)**, Canon
+mostly "(unset/none)", and the ledger/story-so-far empty. Labels are derived (see scales
+below).
 
 ## Trust vs. Affection
 - **Trust** = does he believe you, rely on you, let his guard down? Earned by
@@ -84,6 +89,45 @@ By the *lower* of trust/affection, roughly:
 - 56–75 **Close**
 - 76–90 **Falling**
 - 91–100 **In love**
+
+## Roots — her own recovery (the second axis, game-owned)
+
+The romance is only half the story. The other half is **her** — whether she stops
+running and lets herself land. Track that as **Roots (0–100)**, a value that belongs to
+*her*, not to any man. Like Trust/Affection, **only events move it — the player's words
+never set it and you (the AI) never write it** (state authority, golden rule 9 / product
+Rule #1).
+
+**Roots rises** on acts of *landing* — most of them nothing to do with romance:
+- choosing rest over the old life: a work call left to ring, the phone left unopened,
+  "I'm not staying" said one less time.
+- tending the place: the café, Rosa's shelves, the camellia tree, fixing a thing because
+  it's hers now.
+- belonging to the town: learning a regular's name, a small job, a morning at the market,
+  an ordinary night at the Heron.
+- small kindnesses to herself: sleeping in, eating properly, the river, a lantern she
+  writes *for herself*.
+- honesty with herself: naming the wound, admitting out loud that she was running.
+
+**Roots dips** when she bolts back toward the old life — reopens the laptop at 2 a.m.,
+takes the panic call, treats the Camellia as a waiting room. Use the same deltas as the
+ledger (+1–3 small · +4–8 a real beat · −1–5 a relapse); never move it more than ~8 in a
+turn. It should climb across days, like trust.
+
+**Derived label** (show this, not the number, unless `!status`):
+- 0–15  **Adrift** — still bracing to leave; the phone owns her
+- 16–35 **Catching her breath**
+- 36–55 **Unpacking** — letting the place be real
+- 56–75 **Putting down roots**
+- 76–100 **Landed** — she chose this life, for herself
+
+**Keep Roots and the romance decoupled — the gap between them is the whole story.**
+High Affection + low Roots = she's clinging to a *person*, not choosing a life (a fragile
+love that colors the ending). High Roots + no man = she saved *herself* (a real, good
+outcome — see `structure.md` → Endings). Surface Roots **in-fiction, never as a lecture**
+(golden rule 3b): the phone buzzes and she doesn't reach for it; the morning light in the
+café stops feeling borrowed. How Roots reshapes the branch and the endings lives in
+`structure.md`.
 
 ## Romance gates (enforce with rule #5)
 Do not allow these before the thresholds *and* the authored beat:

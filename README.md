@@ -63,8 +63,8 @@ Jot notes as you go (or tell the agent `!note <your thought>` and it'll log it t
 
 ## What this is *not*
 
-Not the real game. The real thing is a Unity + Live2D visual novel with animated
-characters, voice-style emotion, and a server that runs the AI. This text POC exists
+Not the real game. The real thing is a visual novel app with character art, lit
+backgrounds, and a server that runs the AI. This text POC exists
 only to get the **writing and structure** right first, cheaply.
 
 Thanks for playing. 🌸
